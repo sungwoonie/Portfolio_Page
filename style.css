@@ -369,7 +369,7 @@ h5 {
 .shipped {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: var(--space-2);
 }
 
@@ -1016,13 +1016,14 @@ h5 {
     display: none;
 }
 
+/* 회사 프로젝트 7개가 본문 폭 1014px(1080 구간)부터 한 줄에 들어가는 폭. 넓은 화면에선 늘어나 글자 자리가 약 86px */
 .tab {
-    flex: 1 0 168px;
+    flex: 1 0 144px;
     display: flex;
     align-items: center;
-    gap: var(--space-3);
+    gap: var(--space-2);
     min-width: 0;
-    padding: 12px 14px;
+    padding: 12px 10px;
     text-align: left;
     font: inherit;
     color: var(--color-text-soft);
@@ -1051,8 +1052,8 @@ h5 {
 
 .tab img {
     flex-shrink: 0;
-    width: 40px;
-    height: 40px;
+    width: 36px;
+    height: 36px;
     border-radius: var(--radius-icon);
 }
 
